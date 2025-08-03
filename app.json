@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "Pequena Caixa",
+    "slug": "pequena-caixa",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "android": {
+      "package": "com.macena.pequenacaixa",
+      "versionCode": 1,
+      "permissions": []
+    },
+    "extra": {
+      "eas": {
+        "projectId": "8673a5f1-1ce7-4852-b6b4-69b8ad375147"
+      }
+    }
+  }
+}
